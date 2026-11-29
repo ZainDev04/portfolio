@@ -66,6 +66,24 @@ export const projects: Project[] = [
     code: "https://github.com/ZainDev04/leash",
   },
   {
+    slug: "necromancer",
+    title: "Necromancer",
+    year: "2026",
+    context: "Raising abandoned npm packages with Kiro, Kiroween 2026",
+    summary:
+      "Finds abandoned npm packages with known security holes, has Kiro rewrite them as modern code, and proves the rewrite is a safe swap. An MCP server gives Kiro's agent scan, autopsy and prove tools, and a hook runs the proof on every save. First package: lodash.set, about 2 million downloads a week, no release since 2016. I built it for our team entry.",
+    results: [
+      "10,000 of 10,000 random inputs behave like the original",
+      "4 of 4 known prototype pollution attacks blocked",
+      "Mutation testing: 12 of 12 broken copies caught",
+    ],
+    stack: ["JavaScript", "Node.js", "Kiro", "MCP", "fast-check", "OSV"],
+    image: "/work/necromancer.webp",
+    imageAlt: "Necromancer graveyard page: lodash.set risen and glowing, haunted packages with ghosts, querystring dead.",
+    live: "https://zaindev04.github.io/necromancer/",
+    code: "https://github.com/ZainDev04/necromancer",
+  },
+  {
     slug: "vit",
     title: "Mimetic initialization, reproduced",
     year: "2026",
@@ -230,6 +248,7 @@ const card = (slug: string, file: string, w: number, h: number, alt: string): Or
 export const orbitCards: OrbitCard[] = [
   card("techfest", "techfest-a", 1600, 1000, "Face verification error rate with and without alignment"),
   card("leash", "leash-a", 1600, 1000, "Leash landing page"),
+  card("necromancer", "necromancer-a", 1600, 1000, "Necromancer graveyard: lodash.set risen"),
   card("vit", "vit-a", 1600, 1000, "CIFAR-10 test accuracy per epoch, mimetic against base init"),
   card("flyrank", "flyrank-a", 1600, 1000, "FlyRank capstone paper cover"),
   card("ccpp", "ccpp-a", 1600, 1000, "Power plant output predictor"),
@@ -239,6 +258,7 @@ export const orbitCards: OrbitCard[] = [
   card("stepguard", "stepguard-a", 1600, 1000, "StepGuard method: find the first failing step and repair it"),
   card("parking", "parking-a", 1600, 1000, "3D campus car park after the morning rush"),
   card("leash", "leash-b", 1600, 1000, "Leash: the four checks every payment passes"),
+  card("necromancer", "necromancer-b", 1600, 1000, "Necromancer proof: 10,000 inputs, 4 attacks blocked, 12 mutants caught"),
   card("vit", "vit-b", 1600, 1000, "Final accuracy at 25, 50 and 100 epochs, mimetic against base"),
   card("ccpp", "ccpp-b", 1600, 1000, "Every degree costs about 2.2 MW"),
   card("edupulse", "edupulse-b", 1600, 1000, "EduPulse: a 96% accurate model that answered the wrong question"),
