@@ -49,6 +49,7 @@ export function Work() {
               </ul>
               <div className={styles.links}>
                 {project.live ? <ArrowLink href={project.live}>Live demo</ArrowLink> : null}
+                {project.video ? <ArrowLink href={project.video}>Watch video</ArrowLink> : null}
                 {project.paper ? <ArrowLink href={project.paper}>Paper</ArrowLink> : null}
                 {project.code ? <ArrowLink href={project.code}>Code</ArrowLink> : null}
               </div>

@@ -46,7 +46,7 @@ const DEG = Math.PI / 180;
 const easeOutCubic = (t: number) => 1 - (1 - t) ** 3;
 const easeInOutCubic = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2);
 
-type ProjectInfo = Pick<Project, "slug" | "title" | "year" | "context" | "results" | "live" | "code" | "paper" | "status">;
+type ProjectInfo = Pick<Project, "slug" | "title" | "year" | "context" | "results" | "live" | "video" | "code" | "paper" | "status">;
 
 export function OrbitSphere({
   cards,
@@ -561,6 +561,7 @@ function Caption({ info }: { info: ProjectInfo }) {
       <p className={styles.captionResult}>{info.results[0]}</p>
       <div className={styles.captionLinks}>
         {info.live ? <ArrowLink href={info.live}>Live demo</ArrowLink> : null}
+        {info.video ? <ArrowLink href={info.video}>Watch video</ArrowLink> : null}
         {info.paper ? <ArrowLink href={info.paper}>Paper</ArrowLink> : null}
         {info.code ? <ArrowLink href={info.code}>Code</ArrowLink> : null}
         <a className={styles.more} href={`#project-${info.slug}`}>

@@ -24,6 +24,7 @@ export type Project = {
   image?: string;
   imageAlt?: string;
   live?: string;
+  video?: string;
   code?: string;
   paper?: string;
   status?: "in progress";
@@ -62,7 +63,9 @@ export const projects: Project[] = [
     stack: ["Python", "FastAPI", "PostgreSQL", "Gemini", "PayPal SDK", "MCP"],
     image: "/work/leash.webp",
     imageAlt: "Leash landing page: Your agents pay. You hold the leash.",
-    live: "https://leash-b2xx.onrender.com",
+    // The live demo (https://leash-b2xx.onrender.com) is offline until its database
+    // quota resets on 1 January 2027. Add it back as `live` then.
+    video: "https://youtu.be/iqKs0nRcSy8",
     code: "https://github.com/ZainDev04/leash",
   },
   {

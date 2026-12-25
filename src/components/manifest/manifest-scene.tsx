@@ -139,13 +139,14 @@ export function ManifestScene({ children }: { children: ReactNode }) {
         {isDesktop ? (
           <OrbitSphere
             cards={orbitCards}
-            projects={projects.map(({ slug, title, year, context, results, live, code, paper, status }) => ({
+            projects={projects.map(({ slug, title, year, context, results, live, video, code, paper, status }) => ({
               slug,
               title,
               year,
               context,
               results,
               live,
+              video,
               code,
               paper,
               status,
